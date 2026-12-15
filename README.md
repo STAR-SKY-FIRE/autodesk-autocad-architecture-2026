@@ -75,3 +75,4 @@ Yes. The 2026 series works with the same network license model as the previous r
 Autodesk and AutoCAD are trademarks or registered trademarks of Autodesk, Inc. in the United States and other countries. This page is an independent release-notes summary and is not affiliated with, endorsed by or published by Autodesk.
 
 <!-- m:1e98f48dc4 -->
+
